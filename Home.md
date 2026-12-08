@@ -68,4 +68,4 @@ FilePlayer source is under the [MIT licence](https://github.com/GGadash/FilePlay
 
 Review the [Disclaimer](https://github.com/GGadash/FilePlayer/blob/main/LEGAL_DISCLAIMER.md), [Terms](https://github.com/GGadash/FilePlayer/blob/main/TERMS_OF_USE.md) and [Privacy Notice](https://github.com/GGadash/FilePlayer/blob/main/PRIVACY_NOTICE.md). First launch asks for acceptance. Settings reopens the notice; withdrawing requires two confirmations and closes the app.
 
-![Earlier interface screenshot](https://raw.githubusercontent.com/GGadash/FilePlayer/main/screenshot/MFSP-Screenshot-S.png)
+![FilePlayer interface](https://raw.githubusercontent.com/GGadash/FilePlayer/main/screenshot/MFSP-Screenshot-S.png)

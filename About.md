@@ -32,4 +32,4 @@ Review the [Disclaimer](https://github.com/GGadash/FilePlayer/blob/main/LEGAL_DI
 
 [User guide](https://github.com/GGadash/FilePlayer/blob/main/WIKI.md) · [Release notes](https://github.com/GGadash/FilePlayer/blob/main/RELEASE_NOTES.md)
 
-![Earlier interface screenshot](https://raw.githubusercontent.com/GGadash/FilePlayer/main/screenshot/MFSP-Screenshot-S.png)
+![FilePlayer interface](https://raw.githubusercontent.com/GGadash/FilePlayer/main/screenshot/MFSP-Screenshot-S.png)
